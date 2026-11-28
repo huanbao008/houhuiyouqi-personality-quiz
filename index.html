@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>测一测｜你是《后会友期》里的谁？</title><meta name="description" content="30道生活场景题，遇见你的同频嘉宾"><style>
+:root{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:#343047;background:#f8f5fb}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 12% 10%,#fbe4ed 0,transparent 33%),radial-gradient(circle at 88% 78%,#e3ecff 0,transparent 36%),#f8f5fb}.wrap{width:min(720px,calc(100% - 32px));margin:0 auto;min-height:100vh;display:grid;place-items:center;padding:30px 0}.card{width:100%;background:#ffffffd9;backdrop-filter:blur(14px);border:1px solid #fff;border-radius:28px;padding:clamp(24px,6vw,48px);box-shadow:0 20px 65px #725a9a1c}.eyebrow{color:#9d72a6;font-weight:800;letter-spacing:.2em;font-size:13px}h1{font-size:clamp(32px,6vw,52px);line-height:1.2;margin:18px 0;color:#392e50}h2{font-size:clamp(23px,4vw,31px);line-height:1.42;margin:22px 0}.lead{font-size:18px;line-height:1.8;color:#6b6479}.pill{display:inline-block;background:#f4e8f4;border-radius:999px;color:#8b5b91;padding:8px 14px;font-size:14px;font-weight:700}.button{border:0;background:#8b68a9;color:white;border-radius:16px;padding:16px 26px;font-size:17px;font-weight:800;cursor:pointer;box-shadow:0 9px 20px #8b68a942;transition:transform .18s,background .18s}.button:hover{transform:translateY(-2px);background:#765493}.button:active{transform:scale(.97)}.ghost{background:#f2eaf6;color:#745985;box-shadow:none}.ghost:hover{background:#e9ddf0}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.progress-top{display:flex;justify-content:space-between;gap:12px;color:#8b728e;font-size:14px;font-weight:800}.track{height:9px;background:#efe8f2;border-radius:99px;margin:15px 0 28px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#e7a8be,#9a83d5);border-radius:99px;transition:width .3s}.options{display:grid;gap:12px}.option{width:100%;text-align:left;border:1.5px solid #e7dfeb;border-radius:17px;background:#fff;padding:16px 18px;color:#433d50;font:inherit;font-size:16px;line-height:1.5;cursor:pointer;transition:.18s}.option:hover{border-color:#bb9ac7;background:#fcf7fc;transform:translateY(-1px)}.option.selected{border-color:#9d72b4;background:#f4eafa;box-shadow:inset 0 0 0 1px #9d72b4}.note{font-size:14px;color:#8f8797;line-height:1.7;margin-top:25px}.result-name{font-size:clamp(42px,8vw,68px);margin:8px 0;color:#684878}.section{border-top:1px solid #eee5f0;padding-top:18px;margin-top:24px}.section h3{font-size:16px;color:#9b6a9d;margin:0 0 9px}.section p{font-size:17px;line-height:1.8;margin:0}.quote{background:#f5ebf6;border-radius:18px;padding:18px 20px;font-size:18px;font-weight:700;line-height:1.7;margin-top:26px}.hidden{display:none}@media(max-width:520px){.wrap{align-items:start;padding:20px 0}.card{border-radius:22px}.option{min-height:62px}.actions .button{flex:1}}
+</style></head><body><main class="wrap"><div class="card" id="app"></div></main><script>
+const people=[
+{name:'张萌',tag:'控场有度，清醒有光',why:'你可能在群聊快要冷掉时，悄悄换过一个话题；也曾看出一句话背后的意思，却选了让所有人都舒服的说法。你会照顾场面，也记得给自己留位置。',gift:'你的隐藏技能：把复杂局面理出一条温柔的路。',slogan:'我懂分寸，也有自己的主场。'},
+{name:'马天宇',tag:'温柔接住，边界自持',why:'你会认真回复消息，但不一定立刻交出自己的全部时间；聚会里什么都听见了，回家却能把别人的情绪留在门外。礼貌是你的选择，距离也是。',gift:'你的隐藏技能：在人群里保持一片安静的自留地。',slogan:'我很好相处，也很会和自己相处。'},
+{name:'许飞',tag:'把在意的事，想个明白',why:'你可能为一句没说清的话，在脑海里重新排过好几遍逻辑；遇到真正重要的事，会翻出旧记录确认细节。你的认真，是想把事情放在真实而清楚的位置。',gift:'你的隐藏技能：从一团线里找到最关键的那一根。',slogan:'我认真，是因为我珍惜清楚的答案。'},
+{name:'文吉儿',tag:'柔软表达，自有方向',why:'你会在点餐时说“都可以”，却也会轻轻补一句自己今天想吃什么；不舒服的瞬间你记得，但常挑一个合适的时机再说。你让需要被看见，也让关系有余地。',gift:'你的隐藏技能：用柔和的方式，让事情慢慢靠近心愿。',slogan:'温柔有方向，感受也值得被听见。'},
+{name:'厉娜',tag:'在意，就认真在意',why:'一首歌能让你想起很久以前的聊天；别人随口提过的小事，你可能真的记住并替他留意。你对重要的人和事投入得很完整，也很容易被真诚打动。',gift:'你的隐藏技能：把普通日子过出有温度的记忆点。',slogan:'热烈一点，是我对生活的诚意。'},
+{name:'王子璇',tag:'细腻承接，温暖有回声',why:'你也许在合照前先看别人站得舒不舒服，自己最后才找位置；朋友语气一变，你比谁都早察觉。你习惯先照顾别人的感受，别忘了自己的心意也值得被接住。',gift:'你的隐藏技能：让人觉得“原来有人真的注意到了”。',slogan:'我很会体谅，也正在学着体谅自己。'},
+{name:'白小纯',tag:'气氛一亮，心就敞亮',why:'你会在陌生人之间先抛出一个轻松话题；昨天的小尴尬，今天见面又能自然打招呼。你的热闹没有复杂剧本，只是想让相处轻一点。',gift:'你的隐藏技能：把普通的一天变成大家愿意回忆的一天。',slogan:'开心先到场，真诚随后就来。'},
+{name:'青稚',tag:'直来直往，真心清澈',why:'别人说“随便”，你可能真的开始列选择；收到一条绕弯的消息，你更想直接问一句“你希望我怎么做？”你在意的方式很朴素：把话听清，把事做好。',gift:'你的隐藏技能：在层层暗示里，始终保留一份清澈。',slogan:'我的真心，不需要太多包装。'}];
+const q=[
+['朋友临时把聚餐地点改远了，你第一反应？','看看大家的安排，提一个折中地点','确认自己能否方便到，再回复','问清为什么要改，重新算时间','说说自己原本期待的那家店'],
+['聊天群突然安静三分钟，你会？','抛个轻松话题接上','放下手机，安静也挺好','回看刚才哪句话让话题停了','发个表情，看看谁先回应'],
+['旅行前一天发现行程太满，你会？','挑出最值得去的几个，帮大家减负','保留自己的空白时间','把路线和时长重新排一遍','说出自己最不想错过的一站'],
+['收到一句“有空聊聊”，你会？','先回一句“当然，什么时候方便”','等对方说明具体事情','直接问“想聊哪件事”','想想最近有什么事让对方在意'],
+['新餐厅菜单有四页，你通常？','问大家口味，点几样好分享的','选一道稳妥的，慢慢等','研究配料和评价再决定','先说自己今天想吃的味道'],
+['朋友讲故事讲到一半跑题，你会？','顺着聊，之后再自然带回来','听着，不急着追问','提醒“刚刚那件事后来呢”','跟着他的情绪走'],
+['有人记错了你说过的话，你会？','选合适时机轻轻澄清','若无关紧要就先略过','把原话和当时的情境说清','告诉对方那句话对自己意味着什么'],
+['周末忽然空出半天，你更想？','约人做点有趣的事','一个人恢复电量','处理一直惦记的小任务','去一个会唤起回忆的地方'],
+['朋友送的礼物不是常用款，你会？','认真感谢，找机会用上','收好，自己选择使用时机','问问对方为什么选了它','记住礼物背后的心意'],
+['多人一起拍照时，你通常？','帮忙组织站位和倒计时','站在舒服的位置就好','看看光线和构图','先确认每个人都入镜'],
+['聊天时对方说“我没事”，你会？','换个轻松话题，让他有台阶','给他空间，等他想说','问“需要我做什么吗”','陪一会儿，记住他的状态'],
+['朋友迟到十分钟，你会？','先点饮品，让见面顺利开始','自己看会儿东西','确认新的到达时间','担心他路上是不是遇到事'],
+['收到一条很长的语音，你会？','听完后抓重点回复','有空时再认真听','边听边记关键点','先听语气里的心情'],
+['计划好的电影被换场次，你会？','看看能否顺势安排别的活动','选适合自己的场次','重新核对时间和座位','有点舍不得原先的期待'],
+['朋友问“这件衣服怎么样”，你会？','说出亮点，再给一点具体建议','讲自己的真实感受但留余地','从版型、场合细说','先问他穿上是否自在'],
+['第一次参加陌生人的聚会，你会？','找个共同话题让大家松弛','先观察，慢慢进入','记住每个人的名字和信息','找一个聊得来的人深入聊'],
+['待办清单突然多三件事，你会？','排优先级，协调可帮忙的人','守住原本必须完成的部分','逐项拆解需要的步骤','先处理最让自己挂心的事'],
+['一句玩笑你没听明白，你会？','笑着请对方解释一下','先观察大家反应','直接问笑点在哪里','留意对方原本想表达什么'],
+['朋友兴冲冲展示新爱好，你会？','接话让他讲得更开心','听听，再决定自己是否尝试','问具体怎么开始的','记住他眼睛发亮的瞬间'],
+['两个人同时向你发来邀请，你会？','说明情况，试着协调时间','按自己的精力选择','比较时间和承诺先后','想想哪一边更需要陪伴'],
+['房间里有件东西总找不到，你会？','设一个大家都能记住的位置','给自己的物品留固定角落','回想最后一次使用路径','想起是谁上次急着用它'],
+['有人说“下次约”，你会？','顺手提个可行的日期','等双方真有空再说','问清大概想去哪一天','把这句话当作一份小期待'],
+['你点的饮品做错了，你会？','友好说明，请店员帮忙调整','能接受就喝，不能就提出需求','核对订单后说明差异','先确认自己是不是真的想换'],
+['好友发来一张旧照片，你会？','接上一段好玩的往事','看完笑笑，留在相册里','想起那天的时间地点','想起照片外没拍到的情绪'],
+['一个活动突然需要主持人，你会？','先把流程接起来','看自己是否适合再答应','确认规则和时间安排','留意谁其实最需要支持'],
+['读到一条含糊的工作消息，你会？','整理成清楚的问题回复','等对方补充信息','直接逐条确认交付内容','想想对方是不是正在着急'],
+['朋友说想换个发型，你会？','陪他翻几张参考图','支持他自己做决定','聊聊长度和日常打理','问他想要什么样的感觉'],
+['聚会散场后，你通常？','发一句“今天玩得开心”','回家安静消化一下','确认东西都带齐、安排都结束','反复想起某个特别的瞬间'],
+['看到桌上最后一块甜点，你会？','问问还有谁想吃，分着来','想吃就礼貌问一下','确认是不是有人留着的','想到某个人可能特别喜欢'],
+['有人请你帮一个小忙，你会？','看看怎样做最省大家的事','先确认自己的时间和余力','问清具体需要做到哪一步','感受到对方开口时的小小期待']
+];
+// 四个选项分别侧重组织、边界、厘清与感受；细分维度由情境共同决定。
+const map=[[0,1,2,3],[6,1,2,3],[0,1,2,4],[5,1,7,4],[6,1,2,3],[6,1,2,5],[0,1,2,3],[6,1,2,4],[5,1,2,4],[0,1,2,5],[6,1,7,5],[0,1,2,5],[6,1,2,4],[0,1,2,4],[0,1,2,3],[6,1,2,4],[0,1,2,4],[6,1,7,3],[6,1,2,4],[0,1,2,5],[0,1,2,5],[6,1,7,4],[0,1,2,3],[6,1,2,4],[0,1,2,5],[0,1,7,5],[6,1,2,3],[6,1,2,4],[5,1,7,4],[0,1,2,5]];
+let i=0,answers=Array(q.length).fill(null);const app=document.getElementById('app');function home(){app.innerHTML='<div class="eyebrow">A LITTLE PERSONALITY QUIZ</div><h1>测一测｜你是《后会友期》里的谁？</h1><p class="lead">30 个生活里的小瞬间，找到与你同频的那位嘉宾。不用看过节目，跟着第一反应选就好。</p><span class="pill">约 4 分钟 · 没有标准答案</span><div class="actions"><button class="button" id="start">开始测试</button></div><p class="note">只匹配气质与行事风格，答案仅保留在你的浏览器里。</p>';document.getElementById('start').onclick=()=>{i=0;answers.fill(null);show()}}function show(){let item=q[i];app.innerHTML=`<div class="progress-top"><span>跟着直觉走</span><span>${i+1} / ${q.length}</span></div><div class="track"><div class="fill" style="width:${(i+1)/q.length*100}%"></div></div><span class="pill">生活小剧场</span><h2>${item[0]}</h2><div class="options">${item.slice(1).map((v,j)=>`<button class="option ${answers[i]===j?'selected':''}" data-choice="${j}">${v}</button>`).join('')}</div><div class="actions">${i?'<button class="button ghost" id="prev">上一题</button>':''}<button class="button" id="next" ${answers[i]===null?'disabled style="opacity:.5;cursor:default"':''}>${i===q.length-1?'查看我的结果':'下一题'}</button></div><p class="note">选最像你平时下意识会做的事。</p>`;document.querySelectorAll('.option').forEach(b=>b.onclick=()=>{answers[i]=Number(b.dataset.choice);show()});let p=document.getElementById('prev');if(p)p.onclick=()=>{i--;show()};document.getElementById('next').onclick=()=>{if(answers[i]===null)return;if(i<q.length-1){i++;show()}else result()}}function result(){let score=Array(8).fill(0);answers.forEach((a,n)=>{score[map[n][a]]+=2});let best=Math.max(...score),candidates=score.map((s,j)=>s===best?j:-1).filter(j=>j>=0);let index=candidates.length===1?candidates[0]:candidates[(answers.reduce((v,a,n)=>v+(a+1)*(n+3),0))%candidates.length],p=people[index];app.innerHTML=`<div class="eyebrow">YOUR MATCH</div><span class="pill">你的本命嘉宾</span><h1 class="result-name">${p.name}</h1><p class="lead">${p.tag}</p><div class="section"><h3>为什么是你</h3><p>${p.why}</p></div><div class="section"><h3>你的隐藏特质 & 小彩蛋</h3><p>${p.gift}</p></div><div class="quote">“${p.slogan}”</div><p class="note">愿你带着自己的节奏，遇见更多同频的人。</p><div class="actions"><button class="button" id="again">重新测试</button><button class="button ghost" id="copy">复制分享文案</button></div>`;document.getElementById('again').onclick=home;document.getElementById('copy').onclick=async()=>{let t=`我测出《后会友期》里的本命嘉宾是${p.name}！${p.slogan} 你测出来是谁？ ${location.href}`;try{await navigator.clipboard.writeText(t);document.getElementById('copy').textContent='已复制，去问问朋友吧'}catch{prompt('复制这段分享给朋友',t)}}}home();
+</script></body></html>
